@@ -1,6 +1,21 @@
 # 北化分站赛第二期 · 科研工作流
 
-[第二版](buct-p2-v2/) · [第一版归档](buct-p2/)
+[第三版](buct-p2-v3/) · [第二版](buct-p2-v2/) · [第一版归档](buct-p2/)
+
+## 第三版
+
+|题号|作品|本次改进|用法|本地测试|
+|---|---|---|---|---|
+|01|[清洗汇总指标](buct-p2-v3/01/SKILL.md)|主键标准化、缺测分类和换算复核|[方法](buct-p2-v3/01/METHOD.md)|[实测](buct-p2-v3/01/SUBMISSION.md)|
+|02|[统计推断与解读](buct-p2-v3/02/SKILL.md)|连续变量模型、稳健区间和多重校正|[方法](buct-p2-v3/02/METHOD.md)|[实测](buct-p2-v3/02/SUBMISSION.md)|
+|03|[科研数据可视化](buct-p2-v3/03/SKILL.md)|单栏散点图、分面和图注|[方法](buct-p2-v3/03/METHOD.md)|[实测](buct-p2-v3/03/SUBMISSION.md)|
+|04|[多步骤数据分析](buct-p2-v3/04/SKILL.md)|分析集到报告的复算和版本恢复|[方法](buct-p2-v3/04/METHOD.md)|[实测](buct-p2-v3/04/SUBMISSION.md)|
+|05|[统一系列图素材](buct-p2-v3/05/SKILL.md)|同源素材跨图复用与引用检查|[方法](buct-p2-v3/05/METHOD.md)|[实测](buct-p2-v3/05/SUBMISSION.md)|
+|06|[科研双语标签修订](buct-p2-v3/06/SKILL.md)|框内保护区与逐项像素对照|[方法](buct-p2-v3/06/METHOD.md)|[实测](buct-p2-v3/06/SUBMISSION.md)|
+|09|[学术演示生成与局部编辑](buct-p2-v3/09/SKILL.md)|表格与备注局部编辑、渲染差异|[方法](buct-p2-v3/09/METHOD.md)|[实测](buct-p2-v3/09/SUBMISSION.md)|
+|10|[演示模板适配](buct-p2-v3/10/SKILL.md)|按对象迁移到目标模板并核验|[方法](buct-p2-v3/10/METHOD.md)|[实测](buct-p2-v3/10/SUBMISSION.md)|
+
+## 第二版完整目录
 
 十个可独立使用的 Skill。每个目录包含调用入口、方法示例、辅助脚本和本地验证说明。
 
