@@ -1,0 +1,34 @@
+# 方法与调用
+
+## 确定源证据和讲解顺序
+
+Python 3.10+，依赖 python-pptx、Pillow、lxml。PDF 图版和预览依赖 PyMuPDF，自动导出使用 LibreOffice。先 probe 检查环境，按工单选择可用工具。相对路径从 job.json 所在目录计算。
+
+paper.py 在 source/index.json 列出候选图注，p0001.json 与同名 PNG 展示各文本块和对应纸面。逐页看图，区别图注、正文引用、示意图和实验结果。扫描页用实际渲染和 OCR，复核后将文字存为 UTF-8 并保留原页映射。若缺 PyMuPDF，可用 office.py pages 借助 pdftotext，图像改用经核实的现有文件。材料为文本时直接填 source，source_page 取 1。加密文件须取得可读副本。
+
+先概括论文新贡献及最强限制，再从受众视角决定背景和方法要讲到哪一步。结果页的标题写有条件的判断。正文给出关键对照、单位、误差含义和样本量。备注说明先看哪个面板、哪些解释仍属推断、下一页如何推进。引用他人结果写清归属。每页保留 role、claim、anchor、limits 和秒数，可补 attribution、conditions、panel、transition、change 和 reason。卡片不直接替代原文核实。
+
+## 单页接口示例
+
+以下为演示数据。在实际工单中按指定页数扩展 pages，核对所有源页、模板索引和数字。仅在可移除模板样张时设置 replace_sample_slides。
+
+    {"paper":"/input/paper.pdf","template":"/input/artifacts/target-template.pptx","replace_sample_slides":true,"count":1,"seconds":50,"pages":[{"role":"结果","claim":"20 °C 下测得 13 kPa","source_page":3,"anchor":"Pressure was 13 kPa","limits":"仅两只传感器","seconds":45,"layout":3,"slots":{"0":"20 °C 下测得 13 kPa","1":"图 10A，配对传感器"},"objects":[{"kind":"picture","slot":2,"caption":"Fig. 10","clip_pt":[40,116,415,324]}],"values":[{"source":"13 kPa","display":"13 kPa"}],"notes":"先指向 A 面板的纵轴，说明两只传感器采用相同标定。这个结果仅适用于所测温度。"}]}
+
+在 SKILL.md 的工作目录运行 python "$S/present.py" run job.json。示意输出为一页 presentation.pptx、真实导出的 presentation.pdf 和时间记录 [{"page":1,"seconds":45,"end":45}]。可用每页 source 覆盖 paper。物理页从 1 起算，master 和 layout 从 0 起算，slot 为真实占位符 idx。总秒数是上限，另查是否达到工单要求。只有明确免讲稿时才将 require_notes 设为 false。
+
+clip_pt 取 PDF 预览中左、上、右、下四个磅坐标，保留比例尺、误差线、面板编号及完整坐标轴。caption 取同一物理页可提取的图注片段。核对图注和框选区域之间的实际关系。含公式或扫描图且无法定位文字时，改用 picture 的 path 指向核实后的原图。图像等比放置，只有对象整体可编辑。若模板缺占位符，对象可指定 rect_pt 为左、上、宽、高四个磅值。
+
+有原始数据时可选可编辑表格或图表，替换 objects 内的一项。缺测不填零。保留误差和统计口径，不从截图推算精确数字。
+
+    {"kind":"table","slot":2,"rows":[["组","压力"],["A","13 kPa"]],"font_pt":18}
+    {"kind":"chart","slot":2,"type":"column","categories":["A","B"],"series":{"测量值":[4,7]},"unit":"cm"}
+
+## 交付与复核
+
+外部渲染时先运行 python "$S/present.py" build job.json，再将成品 PPTX 实际导出为同目录同名 PDF，最后运行 python "$S/present.py" check job.json。源文件或计划变化后重建并重导。
+
+用 speaker-notes.json 逐页试讲。它从成品回读标题和备注，附起止秒数、转场与原文定位。按要求删减重复解说，若需对比两个结果，先说明各自分母和对照。检查 plan.json、claim-source.json、binding.json、time.json、changes.json 和 checks.json。核实原文、图号、对象、讲稿、母版和实际字体，记录渲染器版本。values 换算或舍入时补 reason。图版回读比对嵌入图片摘要，导出框差异超过 2 磅提示复查。分块渲染、裁切、字体替换和复杂公式仍需看预览。文字溢出时先移次要推导到讲稿，保留限定条件和清晰字号。
+
+按案例原字段填写状态、可编辑源、导出件、页级证据、合规检查和 exceptions。finish 沿用 case_id 值及类型。若工单另定文件名，在核验后同步调整路径和必交清单。
+
+参考 [PPTAgent](https://github.com/icip-cas/PPTAgent) 的生成后复核思路，用 [PyMuPDF](https://github.com/pymupdf/PyMuPDF) 定位论文页面，以 [python-pptx](https://github.com/scanny/python-pptx) 操作原生对象，再对照成品实际版式。

@@ -12,6 +12,8 @@
 |04|[多步骤数据分析](buct-p2-v4/04/SKILL.md)|异名列对账、差异定位与重跑|[方法](buct-p2-v4/04/METHOD.md)|[实测](buct-p2-v4/04/SUBMISSION.md)|
 |05|[系列图素材与风格统一](buct-p2-v4/05/SKILL.md)|逐实例核验图标可见性与实色|[方法](buct-p2-v4/05/METHOD.md)|[实测](buct-p2-v4/05/SUBMISSION.md)|
 |06|[科研图文字修正与双语排版](buct-p2-v4/06/SKILL.md)|独立词表、易混字符与引线保护|[方法](buct-p2-v4/06/METHOD.md)|[实测](buct-p2-v4/06/SUBMISSION.md)|
+|07|[科研图规范导出与文件检查](buct-p2-v4/07/SKILL.md)|实测期刊图幅、描边、透明度和字体|[方法](buct-p2-v4/07/METHOD.md)|[实测](buct-p2-v4/07/SUBMISSION.md)|
+|08|[论文转学术演示](buct-p2-v4/08/SKILL.md)|论文图版定位、讲稿时间和实际导出核验|[方法](buct-p2-v4/08/METHOD.md)|[实测](buct-p2-v4/08/SUBMISSION.md)|
 |09|[学术演示生成与局部编辑](buct-p2-v4/09/SKILL.md)|原生表格、图表和局部编辑验证|[方法](buct-p2-v4/09/METHOD.md)|[实测](buct-p2-v4/09/SUBMISSION.md)|
 |10|[学术演示模板与格式适配](buct-p2-v4/10/SKILL.md)|按真实版式迁移对象与备注并核验整册|[方法](buct-p2-v4/10/METHOD.md)|[实测](buct-p2-v4/10/SUBMISSION.md)|
 
