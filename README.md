@@ -1,6 +1,19 @@
 # 北化分站赛第二期 · 科研工作流
 
-[第三版](buct-p2-v3/) · [第二版](buct-p2-v2/) · [第一版归档](buct-p2/)
+[第四版](buct-p2-v4/) · [第三版](buct-p2-v3/) · [第二版](buct-p2-v2/) · [第一版归档](buct-p2/)
+
+## 第四版
+
+|题号|作品|本次改进|用法|本地测试|
+|---|---|---|---|---|
+|01|[清洗汇总指标](buct-p2-v4/01/SKILL.md)|字典映射、宽表复原和逐格复核|[方法](buct-p2-v4/01/METHOD.md)|[实测](buct-p2-v4/01/SUBMISSION.md)|
+|02|[统计推断与解读](buct-p2-v4/02/SKILL.md)|同时置信区间、效应量和秩比较|[方法](buct-p2-v4/02/METHOD.md)|[实测](buct-p2-v4/02/SUBMISSION.md)|
+|03|[科研数据可视化](buct-p2-v4/03/SKILL.md)|逐格追溯相关矩阵与灰度核验|[方法](buct-p2-v4/03/METHOD.md)|[实测](buct-p2-v4/03/SUBMISSION.md)|
+|04|[多步骤数据分析](buct-p2-v4/04/SKILL.md)|异名列对账、差异定位与重跑|[方法](buct-p2-v4/04/METHOD.md)|[实测](buct-p2-v4/04/SUBMISSION.md)|
+|05|[系列图素材与风格统一](buct-p2-v4/05/SKILL.md)|逐实例核验图标可见性与实色|[方法](buct-p2-v4/05/METHOD.md)|[实测](buct-p2-v4/05/SUBMISSION.md)|
+|06|[科研图文字修正与双语排版](buct-p2-v4/06/SKILL.md)|独立词表、易混字符与引线保护|[方法](buct-p2-v4/06/METHOD.md)|[实测](buct-p2-v4/06/SUBMISSION.md)|
+|09|[学术演示生成与局部编辑](buct-p2-v4/09/SKILL.md)|原生表格、图表和局部编辑验证|[方法](buct-p2-v4/09/METHOD.md)|[实测](buct-p2-v4/09/SUBMISSION.md)|
+|10|[学术演示模板与格式适配](buct-p2-v4/10/SKILL.md)|按真实版式迁移对象与备注并核验整册|[方法](buct-p2-v4/10/METHOD.md)|[实测](buct-p2-v4/10/SUBMISSION.md)|
 
 ## 第三版
 
