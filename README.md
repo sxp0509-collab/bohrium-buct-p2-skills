@@ -1,6 +1,20 @@
 # 北化分站赛第二期 · 科研工作流
 
-[第四版](buct-p2-v4/) · [第三版](buct-p2-v3/) · [第二版](buct-p2-v2/) · [第一版归档](buct-p2/)
+[第五版](buct-p2-v5/) · [第四版](buct-p2-v4/) · [第三版](buct-p2-v3/) · [第二版](buct-p2-v2/) · [第一版归档](buct-p2/)
+
+## 第五版
+
+|题号|作品|本次改进|用法|本地测试|
+|---|---|---|---|---|
+|01|[数据清洗和字段质量复核](buct-p2-v5/01/SKILL.md)|长宽表统一清洗与字段分母复算|[方法](buct-p2-v5/01/METHOD.md)|[实测](buct-p2-v5/01/SUBMISSION.md)|
+|02|[统计分析与结果解释](buct-p2-v5/02/SKILL.md)|按 ID 配对、排除记录和区间复核|[方法](buct-p2-v5/02/METHOD.md)|[实测](buct-p2-v5/02/SUBMISSION.md)|
+|03|[科研数据可视化](buct-p2-v5/03/SKILL.md)|逐点核验、分轴缺测和原图复跑|[方法](buct-p2-v5/03/METHOD.md)|[实测](buct-p2-v5/03/SUBMISSION.md)|
+|04|[多步骤数据分析](buct-p2-v5/04/SKILL.md)|同源比对、四分位数与报告复算|[方法](buct-p2-v5/04/METHOD.md)|[实测](buct-p2-v5/04/SUBMISSION.md)|
+|05|[系列图素材与风格统一](buct-p2-v5/05/SKILL.md)|跨图素材映射与预览重建|[方法](buct-p2-v5/05/METHOD.md)|[实测](buct-p2-v5/05/SUBMISSION.md)|
+|06|[科研图文字修正与双语排版](buct-p2-v5/06/SKILL.md)|确认词表、引线保护与像素核对|[方法](buct-p2-v5/06/METHOD.md)|[实测](buct-p2-v5/06/SUBMISSION.md)|
+|08|[论文转学术演示](buct-p2-v5/08/SKILL.md)|按页核对论文证据、讲时与交付记录|[方法](buct-p2-v5/08/METHOD.md)|[实测](buct-p2-v5/08/SUBMISSION.md)|
+|09|[学术演示生成与局部编辑](buct-p2-v5/09/SKILL.md)|保护上下标和数字边界的局部改稿|[方法](buct-p2-v5/09/METHOD.md)|[实测](buct-p2-v5/09/SUBMISSION.md)|
+|10|[学术 PPT 模板与格式适配](buct-p2-v5/10/SKILL.md)|迁移原生表格、文字层级与科学符号|[方法](buct-p2-v5/10/METHOD.md)|[实测](buct-p2-v5/10/SUBMISSION.md)|
 
 ## 第四版
 
